@@ -1,0 +1,5 @@
+{
+  "name": "NotebookLM Clone",
+  "description": "A clean, functional clone of the NotebookLM interface with sources, chat, and studio panels.",
+  "requestFramePermissions": []
+}
